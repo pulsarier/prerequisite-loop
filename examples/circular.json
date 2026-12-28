@@ -1,0 +1,30 @@
+{
+  "goal": "email",
+  "initial": [],
+  "steps": [
+    {
+      "id": "activate email",
+      "needs": [
+        "VPN"
+      ],
+      "gives": "email",
+      "duration": 3
+    },
+    {
+      "id": "connect VPN",
+      "needs": [
+        "certificate"
+      ],
+      "gives": "VPN",
+      "duration": 2
+    },
+    {
+      "id": "request certificate",
+      "needs": [
+        "email"
+      ],
+      "gives": "certificate",
+      "duration": 4
+    }
+  ]
+}
